@@ -50,8 +50,12 @@ main h1{
     background-color: white;
   color: aqua ;
 }
+nav.menu a {
+    text-decoration: none;
+     font-size: 1.2em;
+}
 nav{
-    background-color: #2E3D36;
+    background-color:white;
 }
 main{
     background-color: white;
